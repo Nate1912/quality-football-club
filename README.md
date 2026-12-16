@@ -1,2 +1,1 @@
-# quality-football-club
-Official website of Quality Football Club (QFC), Wakiso District, Uganda.
+# Quality Football Club (QFC)\n\nOfficial community club homepage for Quality Football Club, Wakiso District, Uganda. Founded 2023. Friendly match enquiries: Manager Bukirwa, +256 785 613415.\n
