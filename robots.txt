@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nate1912.github.io/quality-football-club/sitemap.xml
